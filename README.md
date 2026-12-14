@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/rbpatil015/LeetQetions/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/rbpatil015/LeetQetions/tree/master/0274-h-index) |
 | [0643-maximum-average-subarray-i](https://github.com/rbpatil015/LeetQetions/tree/master/0643-maximum-average-subarray-i) |
+| [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
 | [1480-running-sum-of-1d-array](https://github.com/rbpatil015/LeetQetions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/rbpatil015/LeetQetions/tree/master/1672-richest-customer-wealth) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rbpatil015/LeetQetions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/rbpatil015/LeetQetions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rbpatil015/LeetQetions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/rbpatil015/LeetQetions/tree/master/0392-is-subsequence) |
+| [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
 ## Sorting
 |  |
 | ------- |
@@ -123,5 +125,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
 | [1672-richest-customer-wealth](https://github.com/rbpatil015/LeetQetions/tree/master/1672-richest-customer-wealth) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
+## Simulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
