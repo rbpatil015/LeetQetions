@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/rbpatil015/LeetQetions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/rbpatil015/LeetQetions/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/rbpatil015/LeetQetions/tree/master/0274-h-index) |
+| [0560-subarray-sum-equals-k](https://github.com/rbpatil015/LeetQetions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/rbpatil015/LeetQetions/tree/master/0643-maximum-average-subarray-i) |
 | [0832-flipping-an-image](https://github.com/rbpatil015/LeetQetions/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/rbpatil015/LeetQetions/tree/master/0977-squares-of-a-sorted-array) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/rbpatil015/LeetQetions/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/rbpatil015/LeetQetions/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/rbpatil015/LeetQetions/tree/master/0290-word-pattern) |
+| [0560-subarray-sum-equals-k](https://github.com/rbpatil015/LeetQetions/tree/master/0560-subarray-sum-equals-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rbpatil015/LeetQetions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Union-Find
 |  |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/rbpatil015/LeetQetions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/rbpatil015/LeetQetions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/rbpatil015/LeetQetions/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/rbpatil015/LeetQetions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/rbpatil015/LeetQetions/tree/master/1480-running-sum-of-1d-array) |
 ## Stack
