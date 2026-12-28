@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/rbpatil015/LeetQetions/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/rbpatil015/LeetQetions/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/rbpatil015/LeetQetions/tree/master/0290-word-pattern) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rbpatil015/LeetQetions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/rbpatil015/LeetQetions/tree/master/0560-subarray-sum-equals-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rbpatil015/LeetQetions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Union-Find
@@ -102,12 +103,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/rbpatil015/LeetQetions/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/rbpatil015/LeetQetions/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/rbpatil015/LeetQetions/tree/master/0392-is-subsequence) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rbpatil015/LeetQetions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rbpatil015/LeetQetions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rbpatil015/LeetQetions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/rbpatil015/LeetQetions/tree/master/0209-minimum-size-subarray-sum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/rbpatil015/LeetQetions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/rbpatil015/LeetQetions/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/rbpatil015/LeetQetions/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rbpatil015/LeetQetions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
